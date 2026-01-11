@@ -1,0 +1,1162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Pizza</title>
+</head>
+<style>
+
+    * {
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        background-image: url(https://img.freepik.com/free-photo/world-cuisine-with-delicious-food_23-2151889989.jpg?semt=ais_hybrid&w=740&q=80);
+           width: 100%;
+        height: 700px;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        color: white;
+    }
+
+    nav {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        padding: 10px;
+        width: 100%;
+        height: 70px;
+        color: aliceblue;
+        margin-top: 8px;
+    }
+
+    ol {
+        list-style: none;
+        text-decoration: none;
+        display: flex;
+        gap: 40px;
+    }
+
+    ol a {
+        text-decoration: none;
+        color: aliceblue;
+    }
+
+    ol a:hover {
+        color: rgb(219, 46, 89);
+        font-size: 20px;
+    }
+  .left a {
+        text-decoration: none;
+        color: aliceblue;
+    }
+.left a:hover {
+        color: rgb(230, 202, 45);
+        font-size: 20px;
+    }      
+.head {
+    text-align: center;
+    margin-top: 100px;
+}
+.head h1 {
+    font-size: 50px;
+    font:bold ;
+}
+.head h6{
+    color: rgb(240, 208, 64);
+    font-size: 25px;
+}
+       button {
+        color: aliceblue;
+        background-color: rgb(236, 193, 49);
+        border-radius: 5%;
+        border: none;
+        width: 130px;
+        height: 40px;
+        padding: 10px;
+        font-size: 10px;
+        margin-top: 20px;
+}
+button:hover {
+        background-color: transparent;
+        cursor: pointer;
+        color: rgb(255, 255, 255);
+        border: solid rgb(255, 255, 255);
+}
+
+
+.sec1 {
+  background: #000000;
+    width: 100%;
+  height: 140px;
+}
+
+.top-bar {
+  background: #000;
+  height: 140px;
+  color: #fff;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid #222;
+}
+
+.item1 {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  max-width: 300px;
+}
+
+.icon1 {
+  color: #f5b942;
+  font-size: 18px;
+  line-height: 1;
+  margin-top: 4px;
+}
+
+.text strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.text small {
+  display: block;
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+
+
+.sec2{
+    display: flex;
+    width: 100%;
+    height: 400px;
+}
+.welcome {
+        background-image: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBw8NDw0NDRAVDQ8NFRUNDQ0NFRcNFQ0VFRUWFhUVFRUYHSggGBolHRUVITEhJSktLi4uFx8zODMtNygtLisBCgoKBQUFDgUFDisZExkrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrK//AABEIAOEA4QMBIgACEQEDEQH/xAAXAAEBAQEAAAAAAAAAAAAAAAABAAIH/8QAIxABAAMAAgEEAwEBAAAAAAAAAAER8CFBMXGBkbFhwdHhUf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDhxBAJIEkgRBAJIEQgSIAggCEgISBFACEgKCBEICggRBAJICEgRSAFIEigCKAIoAigCSAIoAkgSSBJICggRBAEEAkQSRBJEEkaAI0qAI0qABpAyiACKAAoAQgSSBJIEkgSRBEEEUgRVGgVJUaAUq1GjQM0q1NUqBmlWo0qBmlRoUADQAAgECASSBJIEQgKBAqkQVFUaBUa1KjQKlWo0qBUq1b4NKtvsBWrfKrVvg1t9KtvsGa2+1WrfBrb6VAzQrU1QoGaEtSKAA0AAaABJAUkAIQEggijAJqgYBQa1LdHdAaValujugVKtW+DW4Vbje4CtxvdVq3wa3G9lut7gzW32pjVvg7rew3W9wEwK1HdCd4ATAIkACAAIkAkgKCBJICQQJEGAJEbw1ugMGN4G6MbwB3RjeBG8GNzAHdLeI1fhbrUd5jWA3Wv8reI1fg7rUN5jWA3Wv8AIncRqO61CdzGsBuhJneNQneAZkNSJ3gGZBkAAQCBAJFACEBIggSCBahk2DRiRE6zesDEmxE6zE6wN7jWb9N+hevcG9cef6Cvcef6L9P8/ivXuFeuNYC9xrF7dG9e4EzrjWAnb/os3t0JnWAkSbAMyCAAIAFAEigBBBEECQQNmwQNmxBsDEmxZiQN69yr9N+hevcG9uwV69yr9PncC9e4N+u/YC9e5F+m/RvboXt2Cvbtmze3QmQEyJIAAgACAQSBIoAigSSAkECQgaiTe5ZINXuVe5BsDe5V651C1YG9zrV651DdqwN7di9c6lYsFYvcpSAkEAAQASQBJAkUAKQApAiEDSBAlkg0t2EDW7W7CA7tbsIEt2ECCQISgCBAJJAEkCRQApACCCQIIhA0ggaQQFBAUEBQQJBAkECQQJJAkUARQAgggiAIIJAgkkBQQFBAUEBQQJIAQQCRQBJAiCASQJJAkkCSIBIgEkCIQFBAUEBCQJJAkQCSQJJAkkBQQEJAQkBCQJJAkkBSQBJAikCSQBJAkkCSQEJAkkDSSB//2Q==);
+        color : white;
+        height: 400px;
+        width: 700px;
+        background-repeat: no-repeat;
+        background-size: cover;
+        padding: 50px;
+}
+.welcome h2{
+    color: rgb(223, 189, 37);
+    font-size: 40px;
+}
+.welcome p{
+    margin-top: 20px;
+    line-height: 25px;
+}
+.welcome1 img{
+    width: 700px;
+    height: 500px; 
+}
+
+
+
+.sec3{
+    background-image: url(https://bioengineer.org/wp-content/uploads/2016/05/food.png);
+    width: 100%;
+    height: 700px;
+    text-align: center;
+    margin-top: 100px;
+}
+.sec3 h1 {
+    text-align: center;
+    padding-top: 70px;
+    color: rgb(0, 0, 0);
+}
+.sec3 p {
+    text-align: center;
+    padding-top: 20px;
+    color: rgb(0, 0, 0);
+}
+.features{
+    margin-top: 40px;
+    margin-bottom: 40px;
+    display: flex;
+}
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 80px 60px;
+  text-align: center;
+  position: relative;
+}
+.feature::before {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.feature {
+  max-width: 300px;
+  position: relative;
+}
+.icon-box {
+  width: 90px;
+  height: 90px;
+  border: 2px solid #d08c1f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  margin: 0 auto 20px;
+  color: #6b3f00;
+}
+.feature h3 {
+  font-size: 16px;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  color: #000;
+}
+.feature p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #5a4a2a;
+}
+
+
+.sec4{
+    background-color: #0c0c0c;
+    width: 100%;
+    height: 900px;
+    color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+  }
+  .sec4 h1{
+    text-align: center;
+    padding-top: 80px;
+    font-size:50px ;
+  }
+  .sec4 p{
+    text-align: center;
+    padding-top: 20px;
+    margin-bottom: 50px;
+  }
+.back{
+  background-image: url(https://img.freepik.com/free-photo/black-painted-wall-textured-background_53876-110728.jpg);
+  width: 390px;
+  height: 210px;
+  padding: 10px;
+}
+.back h2{
+  font-size: 29px;
+  margin-top: 20px;
+}
+.back h6{
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: lighter;
+}
+.pizza1{
+  display:flex;
+  justify-content: center;
+}
+.pizza1 img{
+  width: 220px;
+  height: 230px;
+  padding: 0px;
+}
+.pizza2 img{
+  width: 220px;
+  height: 230px;
+  padding: 0px;
+}
+.pizza2{
+  display:flex;
+  justify-content: center;
+}
+
+
+.sec5 {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0c0c0c;
+  color: #fff;
+  width: 100%;
+  height: 850px;
+  align-items: center;
+}
+.sec5 h1{
+  text-align: center;
+  font-size:50px ;
+}
+.sec5 p{
+  text-align: center;
+  padding-top: 40px;
+}
+.sec5 h6{
+  text-align: center;
+  padding-top: 20px;
+}
+.menu {
+  max-width: 1200px;
+  display: flex;
+  gap: 60px;
+  padding-top: 100px;
+}
+.menu-column {
+  flex: 1;
+}
+.menu-item {
+  display: flex;
+  margin-bottom: 35px;
+}
+.menu-item img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  margin-right: 20px;
+}
+.item-content {
+  flex: 1;
+}
+.item-header {
+  display: flex;
+  align-items: center;
+}
+.item-header h3 {
+  font-size: 18px;
+  margin: 0;
+  white-space: nowrap;
+}
+.dots {
+  flex: 1;
+  border-bottom: 2px dotted #c99a3b;
+  margin: 0 10px;
+}
+.price {
+  color: #c99a3b;
+  font-weight: bold;
+}
+.menu-item p {
+  font-size: 14px;
+  color: #aaa;
+  margin-top: 8px;
+}
+
+
+.stats-section {
+    position: relative;
+    background: url(https://img.freepik.com/premium-photo/latenight-diners-enjoying-meal-bustling-24hour-eatery_1079150-205138.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 350px;
+    padding-top: 220px;
+    color: #fff;
+}
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+}
+.stats-container {
+    position: relative;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    text-align: center;
+}
+.stat-box {
+    flex: 1;
+}
+.icon {
+    width: 100px;
+    height: 100px;
+    border: 2px solid #d4a24c;
+    color: #d4a24c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin: 0 auto 15px;
+}
+.stat-box h2 {
+    font-size: 36px;
+    color: #d4a24c;
+    margin-bottom: 5px;
+}
+.stat-box p {
+    font-size: 25px;
+    color: #e7e7e7;
+}
+@media (max-width: 768px) {
+    .stats-container {
+        flex-direction: column;
+    }
+}
+
+
+.drinks{
+  width: 100%;
+   height: 600px;
+  display: flex;
+}
+.drinks img{
+ width: 100%;
+    height: 600px; 
+}
+.dri h1{
+  font-size: 40px;
+  text-align: center;
+  padding: 20px;
+}
+.dri{
+  background-image: url(https://img.freepik.com/premium-photo/black-paper-texture-background_469558-36254.jpg);
+  color : white;
+  height: 600px;
+  width: 60%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 30px;
+}
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px 20px;
+}
+.menu-card {
+    width: 280px;
+    text-align: center;
+}
+.image-circle {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+.image-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.menu-card h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+.menu-card p {
+    font-size: 14px;
+    color: #ccc;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+.price {
+    color: #f5b041;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 1px solid #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.btn:hover {
+    background: #f0cd31;
+    color: white
+}
+
+
+.contact-section {
+    position: relative;
+    height: 600px;
+    width: 100%;
+    color: #ffffff;
+    padding-top: 70px;
+    background-image: url(https://img.freepik.com/premium-photo/realistic-close-up-pizza-food-copy-space_548646-40699.jpg?semt=ais_hybrid&w=740&q=80);
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+.over {
+    position: absolute;
+    inset: 0;
+}
+.contact-container {
+    padding-top: 50px;
+    position: relative;
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    gap: 60px;
+}
+.contact-info {
+    flex: 1;
+}
+.contact-info h2 {
+    margin-bottom: 30px;
+}
+.contact-info p {
+    margin-bottom: 20px;
+    color: #ffffff;
+    line-height: 1.6;
+}
+.highlight {
+    color: #f4b95a;
+}
+.contact-form {
+    flex: 1;
+}
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #444;
+    padding: 12px 5px;
+    margin-bottom: 25px;
+    color: #fff;
+}
+.contact-form textarea {
+    height: 120px;
+    resize: none;
+}
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: #ffffff;
+}
+.row {
+    display: flex;
+    gap: 20px;
+}
+.row input {
+    flex: 1;
+}
+.contact-form button {
+    background: #f4b95a;
+    color: #000;
+    border: none;
+    padding: 12px 30px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.contact-form button:hover {
+    background: #e0a94f;
+}
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+    }
+}
+
+
+.footer {
+        background:#0c0c0c;
+        color: #b5b5b5;
+        padding: 60px 40px;
+    }
+    .footer-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 40px;
+        max-width: 1200px;
+        margin: auto;
+    }
+    .footer-column {
+        flex: 1;
+        min-width: 220px;
+    }
+    .footer h3 {
+        color: #ffffff;
+        font-size: 14px;
+        letter-spacing: 1px;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+    }
+    .footer p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+    .blog-item {
+        display: flex;
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+    .blog-item img {
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+        border-radius: 4px;
+    }
+    .blog-item h4 {
+        margin: 0;
+        font-size: 14px;
+        color: #ffffff;
+    }
+    .blog-meta {
+        font-size: 12px;
+        color: #888;
+        margin-top: 6px;
+    }
+    .services ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    .services li {
+        margin-bottom: 10px;
+        font-size: 14px;
+    }
+    .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 14px;
+        font-size: 14px;
+    }
+    .contact-item span {
+        font-size: 16px;
+        color: #ffffff;
+    }
+    @media (max-width: 768px) {
+        .footer {
+            padding: 40px 20px;
+        }
+    }
+ 
+    </style>
+<body>
+      <header>
+        <div>
+             <nav>
+                <div class="left">
+                     <a href="index.html"><h2 style="font-family: cursive;font-size: 35px;">Pizza</h2></a>
+                </div> 
+                <div class="right">
+                    <ol>
+                        <a href="index.html">
+                            <li>HOME</li>
+                        </a>
+                        <a href="menu.html">
+                            <li>MENU</li>
+                        </a>
+                        <a href="services.html">
+                            <li>SERVICES</li>
+                        </a>
+                        <a href="about.html">
+                            <li>ABOUT</li>
+                        </a>
+                        <a href="contact.html">
+                            <li>CONTACT US</li>
+                        </a>
+                    </ol>
+                </div>
+            </nav>
+        </div>
+        <div class="head">
+        <i><h6>Welcome</h6></i>
+        <h1>WE COOK YOUR DESIRED <br> PIZZA RECIPIES </h1>  
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, <br> there live the blind texts.</p>
+        <button>VIEW MENU</button>
+        <button>ORDER NOW</button>
+    </div>
+    </header>
+    <section class="sec1">
+      
+  <div class="top-bar">
+    <div class="item1">
+      <span class="icon1">📞</span>
+      <div class="text">
+        <strong>000 (123) 456 7890</strong>
+        <small>A small river named Duden flows</small>
+      </div>
+    </div>
+     
+    <div class="item1">
+      <span class="icon1">📍</span>
+      <div class="text">
+        <strong>198 West 21th Street</strong>
+        <small>Suite 721 New York NY 10016</small>
+      </div>
+    </div>
+
+    <div class="item1">
+      <span class="icon1">⏰</span>
+      <div class="text">
+        <strong>Open Monday–Friday</strong>
+        <small>8:00am – 9:00pm</small>
+      </div>
+    </div>
+  </div>
+    </section>
+    
+
+    <section class="sec2">
+        <div class="welcome1">
+            <img src="https://www.franciscosegarra.com/wp-content/uploads/2023/05/pizza-restaurant-design.jpg" alt="">
+        </div>
+        <div class="welcome">
+            <h1>WELCOME TO</h1>
+            <h2> <span class="icon2" style="font-size: 30px;">🍕</span>Pizza </h2>
+            <h1> A RESTAURANT </h1>
+          <i> <p>On her way she met a copy. The copy warned the Little <br>
+                Blind Text, that where it came from it would have been <br> 
+                rewritten a thousand times and everything that was left from <br>
+                its origin would be the word "and" and the Little Blind Text <br>
+                 should turn around and return to its own, safe country. But <br>
+                 nothing the copy said could convince her and so it didn’t take <br>
+                 long until a few insidious Copy Writers ambushed her, made her <br>
+                 drunk with Longe and Parole and dragged her into their agency,<br>
+                  where they abused her for their.</p> </i>
+        </div>
+    </section>
+
+    <section class="sec3">
+        <h1>Our Services</h1>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, <br> there live the blind texts.</p>
+       <div class="features">
+              <div class="feature">
+    <div class="icon-box">🥗</div>
+    <h3>HEALTHY FOODS</h3>
+    <p>
+      Even the all-powerful Pointing has no control about the blind texts
+      it is an almost unorthographic.
+    </p>
+  </div>
+
+  <div class="feature">
+    <div class="icon-box">🚴‍♂️</div>
+    <h3>FASTEST DELIVERY</h3>
+    <p>
+      Even the all-powerful Pointing has no control about the blind texts
+      it is an almost unorthographic.
+    </p>
+  </div>
+
+  <div class="feature">
+    <div class="icon-box">🍕</div>
+    <h3>ORIGINAL RECIPES</h3>
+    <p>
+      Even the all-powerful Pointing has no control about the blind texts
+      it is an almost unorthographic.
+    </p>
+  </div>
+       </div>
+    </section>
+
+    <section class="sec4">
+     <h1>HOT PIZZA MEALS</h1>
+      <p>Far far away, behind the word mountains, far from the countries Vokalia and <br>
+        Consonantia, there live the blind texts</p>
+        <div class="pizza1">
+
+            <div>
+              <img src="https://allforpizza.com/wp-content/uploads/2022/07/1460A7EC-CF3B-40E8-B05F-A21E12E85EC6.jpeg" alt="">
+            </div>
+            <div class="back">
+              <h2>Italian Pizza</h2>
+               <h6>Far far away, behind <br>
+                the word mountains, <br>
+                 far from the <br>
+                 countries Vokalia <br>
+                 and Consonantia</h6>
+              <button>Order Now</button>
+            </div>
+
+            <div>
+              <img src="https://inquiringchef.com/wp-content/uploads/2020/05/Greek-Pizza_square.jpg" alt="">
+            </div>
+            <div class="back">
+              <h2>Greek Pizza</h2>
+               <h6>Far far away, behind <br>
+                the word mountains, <br>
+                 far from the <br>
+                 countries Vokalia <br>
+                 and Consonantia</h6>
+              <button>Order Now</button>
+            </div>
+
+            <div>
+              <img src="https://img.freepik.com/premium-photo/human-caucasian-hand-takes-slice-large-pizza-from-carton-box-white-wooden-table_571379-4503.jpg" alt="">
+            </div>
+            <div class="back">
+              <h2>Caucasian Pizza</h2>
+              <h6>Far far away, behind <br>
+                the word mountains, <br>
+                 far from the <br>
+                 countries Vokalia <br>
+                 and Consonantia</h6>
+              <button>Order Now</button>
+            </div>
+            </div>
+
+        </div>
+
+        <div class="pizza2">
+                <div class="back">
+              <h2>American Pizza</h2>
+               <h6>Far far away, behind <br>
+                the word mountains, <br>
+                 far from the <br>
+                 countries Vokalia <br>
+                 and Consonantia</h6>
+              <button>Order Now</button>
+            </div>
+            <div>
+              <img src="https://content.jdmagicbox.com/comp/def_content/pizza-delivery-services/shutterstock-225746563-pizza-delivery-services-11-62rhv.jpg" alt="">
+            </div>
+            
+        
+            <div class="back">
+              <h2>Tomatoe Pie</h2>
+               <h6>Far far away, behind <br>
+                the word mountains, <br>
+                 far from the <br>
+                 countries Vokalia <br>
+                 and Consonantia</h6>
+              <button>Order Now</button>
+            </div>
+            <div>
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzwDXX0w9xGHEawwCy7TEncSUqi4J-ws10Vg&s" alt="">
+            </div>
+
+
+            <div class="back">
+              <h2>Margherita</h2>
+               <h6>Far far away, behind <br>
+                the word mountains, <br>
+                 far from the <br>
+                 countries Vokalia <br>
+                 and Consonantia</h6>
+              <button>Order Now</button>
+            </div>
+            <div>
+              <img src="https://cdn.loveandlemons.com/wp-content/uploads/2023/07/margherita-pizza-recipe.jpg" alt="">
+            </div>
+
+          </div>
+          
+
+            
+        </section>
+
+        <section class="sec5">
+         <h1>Our Menu Pricing</h1>
+          <h6>______________________________</h6>
+          <p>Far far away, behind the word mountains, far from the countries Vokalia and <br>
+            Consonantia, there live the blind texts.</p>
+          <div class="menu">
+  <div class="menu-column">
+
+    <div class="menu-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWnMvy1LiDzjbp_Z4s2yCUGaYVezGjQ95A5A&s" alt="Pizza">
+      <div class="item-content">
+        <div class="item-header">
+          <h3>Italian Pizza</h3>
+          <span class="dots"></span>
+          <span class="price">$20.00</span>
+        </div>
+        <p>A small river named Duden flows by their place and supplies</p>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://paisanospizza.com/wp-content/uploads/2023/07/hwaiian.jpg" alt="Pizza">
+      <div class="item-content">
+        <div class="item-header">
+          <h3>Hawaiian Pizza</h3>
+          <span class="dots"></span>
+          <span class="price">$29.00</span>
+        </div>
+        <p>A small river named Duden flows by their place and supplies</p>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img/https://www.homeruninnpizza.com/wp-content/uploads/2023/08/GreekPizza_MediaTextBlock-1170x760.jpg" alt="Pizza">
+      <div class="item-content">
+        <div class="item-header">
+          <h3>Greek Pizza</h3>
+          <span class="dots"></span>
+          <span class="price">$20.00</span>
+        </div>
+        <p>A small river named Duden flows by their place and supplies</p>
+      </div>
+    </div>
+
+      <div class="menu-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQugXpVRngY9P616NZ57jyx2kl-Xoq_DbC58A&s" alt="Pizza">
+      <div class="item-content">
+        <div class="item-header">
+          <h3>Pepperoni pizza</h3>
+          <span class="dots"></span>
+          <span class="price">$49.91</span>
+        </div>
+        <p>A small river named Duden flows by their place and supplies</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="menu-column">
+
+    <div class="menu-item">
+      <img src="https://outgrilling.com/wp-content/uploads/2024/02/Easy-Hawaiian-Pizza-Recipe-Image-F.jpg" alt="Pizza">
+      <div class="item-content">
+        <div class="item-header">
+          <h3>Hawaiian Special</h3>
+          <span class="dots"></span>
+          <span class="price">$49.91</span>
+        </div>
+        <p>A small river named Duden flows by their place and supplies</p>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4CCy8VuwOj3QfuEbqEY7XepEX1c4uZOLeyA&s" alt="Pizza">
+      <div class="item-content">
+        <div class="item-header">
+          <h3>Ultimate Overload</h3>
+          <span class="dots"></span>
+          <span class="price">$20.00</span>
+        </div>
+        <p>A small river named Duden flows by their place and supplies</p>
+      </div>
+    </div>
+
+    <div class="menu-item">
+      <img src="https://emeals-menubuilder.s3.amazonaws.com/v1/recipes/862692/pictures/large_chicken-bacon-pesto-pizza.jpg" alt="Pizza">
+      <div class="item-content">
+        <div class="item-header">
+          <h3>Bacon Pizza</h3>
+          <span class="dots"></span>
+          <span class="price">$20.00</span>
+        </div>
+        <p>A small river named Duden flows by their place and supplies</p>
+      </div>
+    </div>
+     
+      <div class="menu-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGnFOEI7jmaxAEIXr8d9Six8VvQyNN77MizQ&s" alt="Pizza">
+      <div class="item-content">
+        <div class="item-header">
+          <h3>Bacon Crispy Thins</h3>
+          <span class="dots"></span>
+          <span class="price">$49.91</span>
+        </div>
+        <p>A small river named Duden flows by their place and supplies</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+        </section>
+    
+        <section class="stats-section">
+    <div class="overlay"></div>
+
+    <div class="stats-container">
+
+        <div class="stat-box">
+            <div class="icon">🍕</div>
+            <h2>100</h2>
+            <p>Pizza Branches</p>
+        </div>
+
+        <div class="stat-box">
+            <div class="icon">🏆</div>
+            <h2>85</h2>
+            <p>Number of Awards</p>
+        </div>
+
+        <div class="stat-box">
+            <div class="icon">😊</div>
+            <h2>10,567</h2>
+            <p>Happy Customers</p>
+        </div>
+
+        <div class="stat-box">
+            <div class="icon">👨‍🍳</div>
+            <h2>900</h2>
+            <p>Staff</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="drinks">
+         <div >
+          <img src="https://img.freepik.com/free-photo/reserved-table-restaurant_53876-88.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+        </div>
+
+         <div class="dri">
+          <h1>DRINKS</h1>
+
+          <div class="menu-container">
+
+    <div class="menu-card">
+        <div class="image-circle">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYsZPvz4PdiUmuG3iCGnZ3J_aoLpsCkUqsdA&s" alt="Lemonade Juice">
+        </div>
+        <h3>Lemonade Juice</h3>
+        <p>
+            Far far away, behind the word mountains, far from the countries
+            Vokalia and Consonantia.
+        </p>
+        <div class="price">$2.90</div>
+        <div class="btn">Add to cart</div>
+    </div>
+
+    <div class="menu-card">
+        <div class="image-circle">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxgYegKy1fMFDeI65ysDtUjxzZRVtgOmq4RQ&s" alt="Pineapple Juice">
+        </div>
+        <h3>Pineapple Juice</h3>
+        <p>
+            Far far away, behind the word mountains, far from the countries
+            Vokalia and Consonantia.
+        </p>
+        <div class="price">$2.90</div>
+        <div class="btn">Add to cart</div>
+    </div>
+
+    <div class="menu-card">
+        <div class="image-circle">
+            <img src="https://t4.ftcdn.net/jpg/09/10/09/75/360_F_910097561_8uUqHdglYYAPZQKWeH6VGJHHrST4u3OI.jpg" alt="Soda Drinks">
+        </div>
+        <h3>Soda Drinks</h3>
+        <p>
+            Far far away, behind the word mountains, far from the countries
+            Vokalia and Consonantia.
+        </p>
+        <div class="price">$2.90</div>
+        <div class="btn">Add to cart</div>
+    </div>
+
+</div>
+
+
+         </div>
+
+</section>
+
+<section class="contact-section">
+    <div class="over"></div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+            <h2>Contact Information</h2>
+
+            <p>
+                <strong>Address:</strong><br>
+                198 West 21th Street, Suite 721<br>
+                New York, NY 10016
+            </p>
+
+            <p>
+                <strong>Phone:</strong>
+                <span class="highlight">+1235 2355 98</span>
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                <span class="highlight">info@yoursite.com</span>
+            </p>
+
+            <p>
+                <strong>Website:</strong>
+                <span class="highlight">yoursite.com</span>
+            </p>
+        </div>
+
+        <form class="contact-form">
+            <div class="row">
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+            </div>
+
+            <input type="text" placeholder="Subject">
+
+            <textarea placeholder="Message"></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+    </div>
+</section>
+
+
+<footer class="footer">
+    <div class="footer-container">
+
+  
+        <div class="footer-column">
+            <h3>About Us</h3>
+            <p>
+                Far far away, behind the word mountains, far from the countries
+                Vokalia and Consonantia, there live the blind texts.
+            </p>
+        </div>
+
+        <div class="footer-column">
+            <h3>Recent Blog</h3>
+
+            <div class="blog-item">
+                <img src="https://i.ytimg.com/vi/sOS0vitCku4/maxresdefault.jpg" alt="blog">
+                <div>
+                    <h4>Even the all-powerful Pointing has no control about</h4>
+                    <div class="blog-meta">Sept 15, 2018 · Admin · 19</div>
+                </div>
+            </div>
+
+            <div class="blog-item">
+                <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSt9bZrV6xQfUh_hZRHr7Gb9bW2vI-3AkzRCFLzp2ETGdcYLS2f" alt="blog">
+                <div>
+                    <h4>Even the all-powerful Pointing has no control about</h4>
+                    <div class="blog-meta">Sept 15, 2018 · Admin · 19</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-column services">
+            <h3>Services</h3>
+            <ul>
+                <li>Cooked</li>
+                <li>Deliver</li>
+                <li>Quality Foods</li>
+                <li>Mixed</li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Have a Questions?</h3>
+
+            <div class="contact-item">
+                <span>📍</span>
+                <div>203 Fake St. Mountain View, San Francisco, California, USA</div>
+            </div>
+
+            <div class="contact-item">
+                <span>📞</span>
+                <div>+2 392 3929 210</div>
+            </div>
+
+            <div class="contact-item">
+                <span>✉️</span>
+                <div>info@yourdomain.com</div>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+
+</body>
+</html>

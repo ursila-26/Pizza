@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Menu</title>
+</head>
+<style>
+     * {
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        background-image: url(https://img.freepik.com/free-photo/world-cuisine-with-delicious-food_23-2151889989.jpg?semt=ais_hybrid&w=740&q=80);
+           width: 100%;
+        height: 700px;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        color: white;
+    }
+
+    nav {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        padding: 10px;
+        width: 100%;
+        height: 70px;
+        color: aliceblue;
+        margin-top: 8px;
+    }
+
+    ol {
+        list-style: none;
+        text-decoration: none;
+        display: flex;
+        gap: 40px;
+    }
+
+    ol a {
+        text-decoration: none;
+        color: aliceblue;
+    }
+
+    ol a:hover {
+        color: rgb(219, 46, 89);
+        font-size: 20px;
+    }
+  .left a {
+        text-decoration: none;
+        color: aliceblue;
+    }
+.left a:hover {
+        color: rgb(230, 202, 45);
+        font-size: 20px;
+    }      
+.head {
+    text-align: center;
+    margin-top: 150px;
+}
+.head h1 {
+    font-size: 50px;
+    font:bold ;
+}
+.head ul {
+    justify-content: center;
+   margin-top: 30px;
+    list-style: none;
+    text-decoration: none;
+    display: flex;
+    gap: 20px;
+}
+ ul a {
+        text-decoration: none;
+        color: aliceblue;
+    }
+
+    ul a:hover {
+        color: rgb(231, 204, 51);
+        font-size: 20px;
+    }
+
+ .sec3{
+    background-image: url(https://bioengineer.org/wp-content/uploads/2016/05/food.png);
+    width: 100%;
+    height: 700px;
+    text-align: center;
+}
+.sec3 h1 {
+    text-align: center;
+    padding-top: 70px;
+    color: rgb(0, 0, 0);
+}
+.sec3 p {
+    text-align: center;
+    padding-top: 20px;
+    color: rgb(0, 0, 0);
+}
+.features{
+    margin-top: 40px;
+    margin-bottom: 40px;
+    display: flex;
+}
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 80px 60px;
+  text-align: center;
+  position: relative;
+}
+.feature::before {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.feature {
+  max-width: 300px;
+  position: relative;
+}
+.icon-box {
+  width: 90px;
+  height: 90px;
+  border: 2px solid #d08c1f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  margin: 0 auto 20px;
+  color: #6b3f00;
+}
+.feature h3 {
+  font-size: 16px;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  color: #000;
+}
+.feature p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #5a4a2a;
+}
+
+
+.footer {
+        background:#0c0c0c;
+        color: #b5b5b5;
+        padding: 60px 40px;
+    }
+    .footer-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 40px;
+        max-width: 1200px;
+        margin: auto;
+    }
+    .footer-column {
+        flex: 1;
+        min-width: 220px;
+    }
+    .footer h3 {
+        color: #ffffff;
+        font-size: 14px;
+        letter-spacing: 1px;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+    }
+    .footer p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+    .blog-item {
+        display: flex;
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+    .blog-item img {
+        width: 60px;
+        height: 60px;
+        object-fit: cover;
+        border-radius: 4px;
+    }
+    .blog-item h4 {
+        margin: 0;
+        font-size: 14px;
+        color: #ffffff;
+    }
+    .blog-meta {
+        font-size: 12px;
+        color: #888;
+        margin-top: 6px;
+    }
+    .services ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    .services li {
+        margin-bottom: 10px;
+        font-size: 14px;
+    }
+    .contact-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 14px;
+        font-size: 14px;
+    }
+    .contact-item span {
+        font-size: 16px;
+        color: #ffffff;
+    }
+    @media (max-width: 768px) {
+        .footer {
+            padding: 40px 20px;
+        }
+    }
+ 
+</style>
+<body>
+    <header>
+        <div>
+            <nav>
+                <div class="left">
+                    <a href="index.html"><h2 style="font-family: cursive;font-size: 35px;">Pizza</h2></a>
+                </div> 
+                <div class="right">
+                    <ol>
+                        <a href="index.html">
+                            <li>HOME</li>
+                        </a>
+                        <a href="menu.html">
+                            <li>MENU</li>
+                        </a>
+                        <a href="services.html">
+                            <li>SERVICES</li>
+                        </a>
+                        <a href="about.html">
+                            <li>ABOUT</li>
+                        </a>
+                        <a href="contact.html">
+                            <li>CONTACT US</li>
+                        </a>
+                    </ol>
+                </div>
+            </nav>
+        </div>
+        <div class="head">
+        <h1>OUR SERVICES</h1>  
+        <ul>
+            <a href="index.html"><li>HOME</li></a>
+            <a href="services.html"><li>SERVICES</li></a>
+        </ul>
+    </div>
+    </header>
+
+     <section class="sec3">
+        <h1>Our Services</h1>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, <br> there live the blind texts.</p>
+       <div class="features">
+              <div class="feature">
+    <div class="icon-box">🥗</div>
+    <h3>HEALTHY FOODS</h3>
+    <p>
+      Even the all-powerful Pointing has no control about the blind texts
+      it is an almost unorthographic.
+    </p>
+  </div>
+
+  <div class="feature">
+    <div class="icon-box">🚴‍♂️</div>
+    <h3>FASTEST DELIVERY</h3>
+    <p>
+      Even the all-powerful Pointing has no control about the blind texts
+      it is an almost unorthographic.
+    </p>
+  </div>
+
+  <div class="feature">
+    <div class="icon-box">🍕</div>
+    <h3>ORIGINAL RECIPES</h3>
+    <p>
+      Even the all-powerful Pointing has no control about the blind texts
+      it is an almost unorthographic.
+    </p>
+  </div>
+       </div>
+    </section>
+
+    <footer class="footer">
+    <div class="footer-container">
+
+  
+        <div class="footer-column">
+            <h3>About Us</h3>
+            <p>
+                Far far away, behind the word mountains, far from the countries
+                Vokalia and Consonantia, there live the blind texts.
+            </p>
+        </div>
+
+        <div class="footer-column">
+            <h3>Recent Blog</h3>
+
+            <div class="blog-item">
+                <img src="https://i.ytimg.com/vi/sOS0vitCku4/maxresdefault.jpg" alt="blog">
+                <div>
+                    <h4>Even the all-powerful Pointing has no control about</h4>
+                    <div class="blog-meta">Sept 15, 2018 · Admin · 19</div>
+                </div>
+            </div>
+
+            <div class="blog-item">
+                <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSt9bZrV6xQfUh_hZRHr7Gb9bW2vI-3AkzRCFLzp2ETGdcYLS2f" alt="blog">
+                <div>
+                    <h4>Even the all-powerful Pointing has no control about</h4>
+                    <div class="blog-meta">Sept 15, 2018 · Admin · 19</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-column services">
+            <h3>Services</h3>
+            <ul>
+                <li>Cooked</li>
+                <li>Deliver</li>
+                <li>Quality Foods</li>
+                <li>Mixed</li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3>Have a Questions?</h3>
+
+            <div class="contact-item">
+                <span>📍</span>
+                <div>203 Fake St. Mountain View, San Francisco, California, USA</div>
+            </div>
+
+            <div class="contact-item">
+                <span>📞</span>
+                <div>+2 392 3929 210</div>
+            </div>
+
+            <div class="contact-item">
+                <span>✉️</span>
+                <div>info@yourdomain.com</div>
+            </div>
+        </div>
+
+    </div>
+</footer>
+</body>
+</html>
