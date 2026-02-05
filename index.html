@@ -13,7 +13,7 @@
     header {
         background-image: url(https://img.freepik.com/free-photo/world-cuisine-with-delicious-food_23-2151889989.jpg?semt=ais_hybrid&w=740&q=80);
            width: 100%;
-        height: 700px;
+        height: 100vh;
         background-repeat: no-repeat;
         background-position: center;
         background-size: cover;
@@ -26,7 +26,7 @@
         align-items: center;
         padding: 10px;
         width: 100%;
-        height: 70px;
+        height: auto;
         color: aliceblue;
         margin-top: 8px;
     }
@@ -84,17 +84,40 @@ button:hover {
         color: rgb(255, 255, 255);
         border: solid rgb(255, 255, 255);
 }
+  .menu-toggle {
+  display: none;
+  font-size: 26px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .right {
+    display: none;
+  }
+
+  .right.active {
+    display: block;
+  }
+}
+
 
 
 .sec1 {
   background: #000000;
     width: 100%;
-  height: 140px;
+  height: 50vh;
 }
 
 .top-bar {
   background: #000;
-  height: 140px;
+  height: 50vh;
   color: #fff;
   display: flex;
   justify-content: space-around;
@@ -135,12 +158,12 @@ button:hover {
 .sec2{
     display: flex;
     width: 100%;
-    height: 400px;
+    height: 70vh;
 }
 .welcome {
         background-image: url(data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBw8NDw0NDRAVDQ8NFRUNDQ0NFRcNFQ0VFRUWFhUVFRUYHSggGBolHRUVITEhJSktLi4uFx8zODMtNygtLisBCgoKBQUFDgUFDisZExkrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrKysrK//AABEIAOEA4QMBIgACEQEDEQH/xAAXAAEBAQEAAAAAAAAAAAAAAAABAAIH/8QAIxABAAMAAgEEAwEBAAAAAAAAAAER8CFBMXGBkbFhwdHhUf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDhxBAJIEkgRBAJIEQgSIAggCEgISBFACEgKCBEICggRBAJICEgRSAFIEigCKAIoAigCSAIoAkgSSBJICggRBAEEAkQSRBJEEkaAI0qAI0qABpAyiACKAAoAQgSSBJIEkgSRBEEEUgRVGgVJUaAUq1GjQM0q1NUqBmlWo0qBmlRoUADQAAgECASSBJIEQgKBAqkQVFUaBUa1KjQKlWo0qBUq1b4NKtvsBWrfKrVvg1t9KtvsGa2+1WrfBrb6VAzQrU1QoGaEtSKAA0AAaABJAUkAIQEggijAJqgYBQa1LdHdAaValujugVKtW+DW4Vbje4CtxvdVq3wa3G9lut7gzW32pjVvg7rew3W9wEwK1HdCd4ATAIkACAAIkAkgKCBJICQQJEGAJEbw1ugMGN4G6MbwB3RjeBG8GNzAHdLeI1fhbrUd5jWA3Wv8reI1fg7rUN5jWA3Wv8AIncRqO61CdzGsBuhJneNQneAZkNSJ3gGZBkAAQCBAJFACEBIggSCBahk2DRiRE6zesDEmxE6zE6wN7jWb9N+hevcG9cef6Cvcef6L9P8/ivXuFeuNYC9xrF7dG9e4EzrjWAnb/os3t0JnWAkSbAMyCAAIAFAEigBBBEECQQNmwQNmxBsDEmxZiQN69yr9N+hevcG9uwV69yr9PncC9e4N+u/YC9e5F+m/RvboXt2Cvbtmze3QmQEyJIAAgACAQSBIoAigSSAkECQgaiTe5ZINXuVe5BsDe5V651C1YG9zrV651DdqwN7di9c6lYsFYvcpSAkEAAQASQBJAkUAKQApAiEDSBAlkg0t2EDW7W7CA7tbsIEt2ECCQISgCBAJJAEkCRQApACCCQIIhA0ggaQQFBAUEBQQJBAkECQQJJAkUARQAgggiAIIJAgkkBQQFBAUEBQQJIAQQCRQBJAiCASQJJAkkCSIBIgEkCIQFBAUEBCQJJAkQCSQJJAkkBQQEJAQkBCQJJAkkBSQBJAikCSQBJAkkCSQEJAkkDSSB//2Q==);
         color : white;
-        height: 400px;
+        height: auto;
         width: 700px;
         background-repeat: no-repeat;
         background-size: cover;
@@ -162,9 +185,9 @@ button:hover {
 
 
 .sec3{
-    background-image: url(https://bioengineer.org/wp-content/uploads/2016/05/food.png);
+    background-color: rgb(236, 193, 49);
     width: 100%;
-    height: 700px;
+    height: auto;
     text-align: center;
     margin-top: 100px;
 }
@@ -226,7 +249,7 @@ button:hover {
 .sec4{
     background-color: #0c0c0c;
     width: 100%;
-    height: 900px;
+    height: 80vh;
     color: white;
     background-repeat: no-repeat;
     background-size: cover;
@@ -628,13 +651,69 @@ button:hover {
             padding: 40px 20px;
         }
     }
+@media (max-width: 768px) {
+
+  nav {
+    flex-direction: column;
+    height: auto;
+  }
+
+  ol {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .sec2,
+  .features,
+  .pizza1,
+  .pizza2,
+  .menu,
+  .drinks,
+  .contact-container {
+    flex-direction: column;
+  }
+
+  .welcome,
+  .welcome1,
+  .dri {
+    width: 100%;
+    height: auto;
+  }
+
+  .pizza1 img,
+  .pizza2 img {
+    width: 100%;
+    height: auto;
+  }
+
+  .menu {
+    padding: 40px 20px;
+  }
+
+  header {
+    height: auto;
+    padding-bottom: 50px;
+  }
+
+  .head h1 {
+    font-size: 32px;
+  }
+
+  .stats-section {
+    height: auto;
+    padding: 100px 20px;
+  }
+}
  
     </style>
 <body>
       <header>
         <div>
              <nav>
-                <div class="left">
+                 <button class="menu-toggle">☰</button>
+
+               <div class="left">
                      <a href="index.html"><h2 style="font-family: cursive;font-size: 35px;">Pizza</h2></a>
                 </div> 
                 <div class="right">
@@ -1157,6 +1236,48 @@ button:hover {
     </div>
 </footer>
 
+<script>
+  const toggleBtn = document.querySelector('.menu-toggle');
+  const menu = document.querySelector('.right');
+
+  toggleBtn.addEventListener('click', () => {
+    menu.classList.toggle('active');
+  });
+
+  const cartButtons = document.querySelectorAll('.btn');
+
+  cartButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      alert('Item added to cart 🛒');
+    });
+  });
+
+  const form = document.querySelector('.contact-form');
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    const inputs = form.querySelectorAll('input, textarea');
+    let valid = true;
+
+    inputs.forEach(input => {
+      if (!input.value.trim()) {
+        valid = false;
+        input.style.borderBottom = '1px solid red';
+      } else {
+        input.style.borderBottom = '1px solid #444';
+      }
+    });
+
+    if (valid) {
+      alert('Message sent successfully ✅');
+      form.reset();
+    }
+  });
+
+
+
+</script>
 
 </body>
 </html>
